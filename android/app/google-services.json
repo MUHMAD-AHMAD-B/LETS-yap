@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1039101364602",
+    "project_id": "lets-yapp-5d062",
+    "storage_bucket": "lets-yapp-5d062.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039101364602:android:9dd691265db334e8646ec3",
+        "android_client_info": {
+          "package_name": "com.example.yapping"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1039101364602-rldu004l2bbhjdiv4lvcfcvftdmgruoi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.yapping",
+            "certificate_hash": "e8acf26e9807ac717bb1eefa9c280e0f03d92163"
+          }
+        },
+        {
+          "client_id": "1039101364602-14a88b3qkvve5in5vcs9tv48upqje1jg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYBTje8kOTK32D0fFkRdpT9KJ7tKs-1eQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1039101364602-0hisnhpn3okkdp2v7kq7uik0870nl6el.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1039101364602-4g9etovs3ko3gpno72lo1od6riqparq5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.yapping"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
